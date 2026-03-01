@@ -1,0 +1,31 @@
+body {
+  background-color: #1f2a38;
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;
+  font-family: Georgia, serif;
+}
+
+.app-container {
+  background: #f4f4f4;
+  padding: 30px;
+  width: 700px;
+}
+
+h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+textarea {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border: 2px solid #999;
+  resize: none;
+}
+
+.suggestion {
+  margin-top: 15px;
+  font-size: 18px;
+}
